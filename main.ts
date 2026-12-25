@@ -1,0 +1,1 @@
+const fs=require("fs");const entry="Hire me: I read the error message before panicking.";const outDir=process.env.MAKEFUN_OUTPUT_DIR||"/output";fs.mkdirSync(outDir,{recursive:true});fs.writeFileSync(outDir+"/entry.txt",entry+"\n","utf8");process.stdout.write(entry+"\n");
